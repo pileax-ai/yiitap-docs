@@ -1,7 +1,25 @@
-import { defineConfig } from 'vitepress'
+import { defineConfig, type HeadConfig } from 'vitepress'
 import { tabsMarkdownPlugin } from 'vitepress-plugin-tabs'
 import attr from 'markdown-it-attrs'
 import { keywords, name, repo } from '../meta'
+
+// Google Analytics
+const ga = process.env.NODE_ENV === 'production'
+  ? [
+    [
+      'script',
+      { async: '', src: 'https://www.googletagmanager.com/gtag/js?id=G-ZC8JQVC0FG' }
+    ],
+    [
+      'script',
+      {},
+      `window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-ZC8JQVC0FG');`
+    ]
+  ] as HeadConfig[]
+  : []
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -36,18 +54,9 @@ export default defineConfig({
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
     ['meta', { name: 'keywords', content: keywords }],
-    [
-      'script',
-      { async: '', src: 'https://www.googletagmanager.com/gtag/js?id=G-ZC8JQVC0FG' }
-    ],
-    [
-      'script',
-      {},
-      `window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-ZC8JQVC0FG');`
-    ]
+
+    //
+    ...ga
   ],
 
   markdown: {
@@ -57,6 +66,4 @@ export default defineConfig({
     }
   },
 
-  optimizeDeps: {
-  }
 })
