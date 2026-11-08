@@ -46,6 +46,7 @@ export function sidebarGuide(locale :string) {
         // { text: 'Video', link: extension('video') },
       ]
     },
+    { text: t('shortcuts'), link: 'shortcuts' },
     { text: t('styles'), link: 'styles' },
     { text: t('contributing'), link: 'contributing' },
     // {

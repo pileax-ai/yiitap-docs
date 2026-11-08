@@ -107,6 +107,7 @@ const { isDark } = useData();
 const { aiOption, onStreamingChatCompletion } = useAi()
 
 const localeAlt = ref('en')
+const headingCollapsible = ref(true)
 const yiiEditor = ref<InstanceType<typeof YiiEditor>>()
 const tocRef = ref<InstanceType<typeof ODocToc>>()
 provide('locale', localeAlt)
@@ -136,7 +137,7 @@ const options = computed(() => {
       show: true,
       add: 'empty',
     },
-    // showSideNode: true,
+    collapsible: headingCollapsible.value,
     pageView: 'page',
     mainMenu: [
       'bold',
@@ -171,18 +172,24 @@ const options = computed(() => {
       OUploadManager.configure({
         onUpload: onUpload,
       }),
+      {
+        name: 'OCollapsibleHeading',
+        configure: {
+          enabled: () => headingCollapsible.value,
+        },
+      },
       'InlineMath',
       'Markdown',
       'OAudio',
       'OBlockMath',
       'OColon',
       'OColorHighlighter',
-      'ODetails',
       'OEmbed',
       'OImage',
       'OModelViewer',
       'OMultiColumn',
       'OShortcut',
+      'OToggleBlock',
       'OVideo',
     ],
   }
