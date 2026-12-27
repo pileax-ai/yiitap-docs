@@ -15,20 +15,14 @@ importers:
         specifier: ^0.2.0
         version: 0.2.0(mermaid@11.12.0)
       '@yiitap/vue':
-        specifier: ^0.21.0
-        version: 0.21.0(4565b22cb0e39c373963a37ab491b818)
+        specifier: ^0.22.0
+        version: 0.22.0(49ab6e9b28c273573e6b4f292063fa7a)
       '@yiitap/vue-preset':
-        specifier: ^0.21.0
-        version: 0.21.0(@floating-ui/dom@1.7.4)(@tiptap/extension-code-block@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(highlight.js@11.11.1)(katex@0.16.25)(lowlight@3.3.0)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.42.9)(vue@3.5.13)(y-protocols@1.0.7(yjs@13.6.29))(yjs@13.6.29)
+        specifier: ^0.22.0
+        version: 0.22.0(@floating-ui/dom@1.7.4)(@tiptap/extension-code-block@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(highlight.js@11.11.1)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.42.9)(vue@3.5.13)(y-protocols@1.0.7(yjs@13.6.29))(yjs@13.6.29)
       katex:
         specifier: ^0.16.25
         version: 0.16.25
-      markdown-it:
-        specifier: ^14.1.1
-        version: 14.1.1
-      mermaid:
-        specifier: ^11.12.0
-        version: 11.12.0
       openai:
         specifier: ^4.88.0
         version: 4.89.0
@@ -1009,157 +1003,169 @@ packages:
   '@vueuse/shared@12.7.0':
     resolution: {integrity: sha512-coLlUw2HHKsm7rPN6WqHJQr18WymN4wkA/3ThFaJ4v4gWGWAQQGK+MJxLuJTBs4mojQiazlVWAKNJNpUWGRkNw==}
 
-  '@yiitap/core@0.21.0':
-    resolution: {integrity: sha512-jpWb+ELERztBmtFU9p9pvSo6P2rfKLaP+KOQleP/s1iP7d41nQCnLyWkd+horJaDOLRhaNMHrb9cu/qx6zO3sQ==}
+  '@yiitap/core@0.22.0':
+    resolution: {integrity: sha512-g4fFk5vaAZMKNQktN5skuwSo0usaFHOFtxBiznNENsQm+HhEaPWvynDk5aCzJxvyOAr5sTNRT6MGRrmuE7lJWw==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
       '@tiptap/pm': ^3.32.0
 
-  '@yiitap/extension-ai-block@0.21.0':
-    resolution: {integrity: sha512-1NPcDtns77gCbiUdxUW009zNuMbCy/A6efV8GTRYSglbdRZUGyM2k/pzrVMpoQ40QdHsj1Kegguxku9foQAASQ==}
+  '@yiitap/extension-ai-block@0.22.0':
+    resolution: {integrity: sha512-mMqVkDPCKXUsWrQh88o6tV8MnxghM7/dqtxSJw+yogoQfVZN/ZnZqV1gW18qWasb/6Gu5ebkuTG02kQ+LvUhcg==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
       '@tiptap/pm': ^3.32.0
-      '@yiitap/core': 0.21.0
+      '@yiitap/core': 0.22.0
 
-  '@yiitap/extension-blockquote@0.21.0':
-    resolution: {integrity: sha512-cS7DT4f4tDu0XV1ipd2Bnr8OBXkmj5nokdYVOSagBLHqwj/CXSPqeUUfo4HZkVKG2DNvjgpOrRWeBSTT5nhLSw==}
+  '@yiitap/extension-blockquote@0.22.0':
+    resolution: {integrity: sha512-9jm9WF+5yAX5E5np+FZjf3HjxDW/L9mOFFgWBvj742upE+gvWGMTfaE8k2G4qsGycpMsgAIdHYoJDyhkW6l05Q==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
 
-  '@yiitap/extension-callout@0.21.0':
-    resolution: {integrity: sha512-sYTgpEzn8QDCtoFLhd4JqmdpSsfyjM+p9xHI0+MHZ3/uit+CCxILI1lVeWthgsYUZSa7ie9f9RXHXkLYYtIDbw==}
-    peerDependencies:
-      '@tiptap/core': ^3.32.0
-      '@tiptap/pm': ^3.32.0
-
-  '@yiitap/extension-char-command@0.21.0':
-    resolution: {integrity: sha512-rUs8A98BlLxx7dsBagx5Vy7vodDx14BEgiFR5luJe9BCHcAVTPsbAEKmkHVFx4g3HEwjKkniQsyTT4c4ZKhaNw==}
+  '@yiitap/extension-callout@0.22.0':
+    resolution: {integrity: sha512-1/+IVN6zPZjOCjf4e/PpEN+chlVX5ewCUmeKcAwSR+9IDdeKFu87NMr7o5INqZY15GmNKtpPlYtYyqH3qZ9gTg==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
       '@tiptap/pm': ^3.32.0
 
-  '@yiitap/extension-collapsible-heading@0.21.0':
-    resolution: {integrity: sha512-nXgk6mpRNzO1aLCHfAqaGYhnhALVHAmZRqUt5EXS+0yf3ikolZvBc+38c0KrbwkRFQFxKsyADVlYnEfIBsf48A==}
+  '@yiitap/extension-char-command@0.22.0':
+    resolution: {integrity: sha512-R0ws+XEynU/yrZcdLUZSpqbXNg7cIGGTsoGow6E2s1kz8Kj5M3/ctqz+He6YfV/PqCJjqO1bDU+SJVeqsr8Fyw==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
       '@tiptap/pm': ^3.32.0
 
-  '@yiitap/extension-color-highlighter@0.21.0':
-    resolution: {integrity: sha512-8Tj84PFNEYQnadNNA/lrUviH/vyULLpxgkvAFYmNZ3J8xdGTJ1mfe/kjL2KOPMznI+aqrJX4l2V8/HUDgIYl0A==}
+  '@yiitap/extension-collapsible-heading@0.22.0':
+    resolution: {integrity: sha512-jjVYGhJguUuugM7M8M2lRsEOjW7JwtfceXs85QToVaaDpi3bksCF8jxAHqrdl4Hr12J4YC1EE5I3EEQ0Mk7eUQ==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
       '@tiptap/pm': ^3.32.0
 
-  '@yiitap/extension-content-guard@0.21.0':
-    resolution: {integrity: sha512-MkjH3UwVYpVQqNn+qCv6fqkOoeh7Kg+fWA88HHB57RD5KZeCX2pbif+UsmGDFoFtTreC0yBgFIHOBW2JarrkHA==}
-    peerDependencies:
-      '@tiptap/core': ^3.32.0
-      '@yiitap/core': 0.21.0
-
-  '@yiitap/extension-embed@0.21.0':
-    resolution: {integrity: sha512-kRtF0W0kj4Vg+ESZ43UkJdg8P4hfzxnzQc4CK5IyB6F7qCCbzAGiPHYkHRkW7Gqfyu6Jn3+WvdEb+Ftfo63feA==}
+  '@yiitap/extension-color-highlighter@0.22.0':
+    resolution: {integrity: sha512-94UOX+xWBDN983f/HfMQD6vZrayujZ8cywJfuonJyNWorc3qeC7Rzs+iB1Qi2B7iUATQwnfNZy8sHWMxnkJ+dA==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
       '@tiptap/pm': ^3.32.0
 
-  '@yiitap/extension-encrypted@0.21.0':
-    resolution: {integrity: sha512-FRZKH1rWOG7PXosWW6MlDq+OVNb+lIHszKrlOl2XIE/FAHWlBHCwKs0+M/CaIqVrkAH/4VLr8aXuYcLD/pF6DQ==}
+  '@yiitap/extension-content-guard@0.22.0':
+    resolution: {integrity: sha512-2uVY+xfsxEmf5YFBmqJcl6+wMnMj+9wC78VGDPQmjDtUmuKjxljEHxNWyWVWPOH7P/gq1wg5Z+GNVe3Fow7xyA==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
-      '@tiptap/pm': ^3.32.0
-      '@yiitap/core': 0.21.0
+      '@yiitap/core': 0.22.0
 
-  '@yiitap/extension-image@0.21.0':
-    resolution: {integrity: sha512-2VqNmNqKq2pLNprM95aVWy+MjAGkdngSxtXhZ2Qmd7oLT8m9oOD8/bjtcGBuzrMp3KRKYPv7ADpK522HvMfFfA==}
+  '@yiitap/extension-database@0.22.0':
+    resolution: {integrity: sha512-icfrFm0C0ZuFHsLmsXMJ8b760IQlBepWoOELysp3hrEMczWI/A1Yn9hWAv7EtPyaQG+MpzIa6UXrB8KbY8o/JQ==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
-      '@tiptap/pm': ^3.32.0
 
-  '@yiitap/extension-inline-placeholder@0.21.0':
-    resolution: {integrity: sha512-ZEqxqvCOJ9qBg8bUw24OC8zt7FcPsn452xSjt3pY9IR7fQB7g+RztQtgZ9r+Vz4ZXNl5pWsw9P+zzgZpHTINeg==}
-    peerDependencies:
-      '@tiptap/core': ^3.32.0
-      '@tiptap/pm': ^3.32.0
-
-  '@yiitap/extension-model-viewer@0.21.0':
-    resolution: {integrity: sha512-ywcgmZiZjpXrliDnw6CI6Pzbs0vRfVvbv7WNF1pSCTs4q2+97xIp2AxED3+wzpwL4YM5b1VXQ2ZMZ2GFeIVSlg==}
+  '@yiitap/extension-embed@0.22.0':
+    resolution: {integrity: sha512-B+s1q/+F//D6klJhd6SW5b45uCZ+nLcIrDw59ifhUFldZD1H6wgkUwqzoieKMaQ1HKXm+fsVNwgQ6VqFb480pA==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
       '@tiptap/pm': ^3.32.0
 
-  '@yiitap/extension-multi-column@0.21.0':
-    resolution: {integrity: sha512-NRcpNV1qJpGSmVrX3AL6U+mQXS9HoXcv3Il7W/qZpFoJTU3LyUX1uEKMlJTm2iVnGz4In/qM+P3VmL39jK00pg==}
+  '@yiitap/extension-encrypted@0.22.0':
+    resolution: {integrity: sha512-xvtNUWAgjemzk8msBobiE0rZfzsBfpMnBBB74ezMyXuUw1z8P0+8KqNOrNcvcR4ycX7aaIIAvS5D8l/N4FfV7g==}
+    peerDependencies:
+      '@tiptap/core': ^3.32.0
+      '@tiptap/pm': ^3.32.0
+      '@yiitap/core': 0.22.0
+
+  '@yiitap/extension-image@0.22.0':
+    resolution: {integrity: sha512-DngsxV/HBybXYphE+A/AOF1fgO9M52KxZBqmdQQiv0Q3qUKXzz50HjV5MC7A8A2IqG09QTXlqIpSlYLDe3U2kw==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
       '@tiptap/pm': ^3.32.0
 
-  '@yiitap/extension-placeholder@0.21.0':
-    resolution: {integrity: sha512-TKlMJim3K57M3BECwD8xHxBGvqIBgWMLtZ7+U1OMJxjH2/wgg9s944g0+v5L87ZjDkoYPhDY7ZcdCzfJvjlG9g==}
+  '@yiitap/extension-inline-placeholder@0.22.0':
+    resolution: {integrity: sha512-anjplip/hHGYTrcQiq6CkwQM6ZPd1sZdiDraYv7VjS6R+6GYBrCKzoK9KT5uqYuVRHaigEQxfVxJzuNQXziHyQ==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
       '@tiptap/pm': ^3.32.0
 
-  '@yiitap/extension-selection-decoration@0.21.0':
-    resolution: {integrity: sha512-x0oQTuGGLlpvA0+G3HUaJqZoH6oSMgrnKYFuhUK43UXTgS066ZDVC2lM265k+iuzH764WTkQijIOp/tcJ3SWrA==}
+  '@yiitap/extension-model-viewer@0.22.0':
+    resolution: {integrity: sha512-/TyNoTRT2WjGkfTyU/uiM4vyzSV1rq2jiKJ01JYCl31rSEbiPCxGLFCxcyu/mvh+QX4BInphZlQUSpQM6JCtfw==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
       '@tiptap/pm': ^3.32.0
 
-  '@yiitap/extension-shortcut@0.21.0':
-    resolution: {integrity: sha512-dLNoFxg8jk6fXb+KsTuyPMYaVHsUDqn80r9zxDmPGk4M3gvXk0rrUHzOnmzDDoAaNMRT66qRZ5pQ5K82en885g==}
+  '@yiitap/extension-multi-column@0.22.0':
+    resolution: {integrity: sha512-tV+IyQBJ3mP9AoMFRY3FJbYpqvLU5BuYoHIsTzOwiS0ubWwb+57mm/ytRUdgVbDSU5O4NREVxOqVhviu2SaBEQ==}
+    peerDependencies:
+      '@tiptap/core': ^3.32.0
+      '@tiptap/pm': ^3.32.0
+
+  '@yiitap/extension-placeholder@0.22.0':
+    resolution: {integrity: sha512-Ine6ryNBPTUdiC/iBE3suWbxv41LLrRPA0JQKTJLk94Dwt+EINK017ONJwy3+3h113NBBNNub0PhjSGQhrngNQ==}
+    peerDependencies:
+      '@tiptap/core': ^3.32.0
+      '@tiptap/pm': ^3.32.0
+
+  '@yiitap/extension-selection-decoration@0.22.0':
+    resolution: {integrity: sha512-ggA7jlfneS/3HQHpB4LIONbeKH/zAFWWAyBIKMa3iHrn75ZjGqmK6g//D8idkcgXtwPdcSGLihKuwg1YyHVHQw==}
+    peerDependencies:
+      '@tiptap/core': ^3.32.0
+      '@tiptap/pm': ^3.32.0
+
+  '@yiitap/extension-shortcut@0.22.0':
+    resolution: {integrity: sha512-Gpz3jh1axrH9U4qYx2J1zD9uHeAKxeJjbwUn+K1glGycCiR/QxoZbGi5oDrNQPdW8phMjhRyqPSGr0YMu8m+zg==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
       '@tiptap/extension-document': ^3.32.0
       '@tiptap/markdown': ^3.32.0
       '@tiptap/pm': ^3.32.0
 
-  '@yiitap/extension-table-wrapper@0.21.0':
-    resolution: {integrity: sha512-6kgLqHlfXT0qZGECLEBQtwrzFIOO+xHVgT47UmU0QaDB5+OsO8wWQGOQpHZ0JKnnoZMbWbWnlh7l5dbjL3k2Pg==}
+  '@yiitap/extension-table-wrapper@0.22.0':
+    resolution: {integrity: sha512-f8iWJbnQ3mzXZBo0Ig8XQhL1wDxlzZSsKspRjYmWPUcT6ednGgOyEegQIWW4V6ZGMahGHZtfk55rdgewcBSTUw==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
       '@tiptap/extension-table': ^3.32.0
       '@tiptap/pm': ^3.32.0
 
-  '@yiitap/extension-table@0.21.0':
-    resolution: {integrity: sha512-CX8oUzyfgziIlo2j3GUB0yMSW9hL9TdQ0CSPAqcJmnADYTev5fVoxyo50otYL5FzeCVwTCK/tZwUYzIqjwWDyw==}
+  '@yiitap/extension-table@0.22.0':
+    resolution: {integrity: sha512-nnD3KXxxxrabMMtgaD5KR5JtctT1A1ZnkuXsVf/jkMbFSpGgpXFkKpzIgFZJUfjhN9c8uuOTaLN6JkjkFvLDCA==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
       '@tiptap/pm': ^3.32.0
 
-  '@yiitap/extension-task-item@0.21.0':
-    resolution: {integrity: sha512-/Vtpwehuj/JEUmiFtlkAoKuQ1ZbqsQyFYxB6+MUu6QtNsP/jD/U7h5ghdhdOZLEpgizl3YQUO3W3iCkueFwhvw==}
+  '@yiitap/extension-task-item@0.22.0':
+    resolution: {integrity: sha512-shGx7hlVvkCmSS4Ypik5ySgN4zD0xdgVr5C/OI2gYsEiAIZo53tc5AzI7r0WhKL/11A+ev5lb+OqKUdkkIqnYw==}
     peerDependencies:
       '@tiptap/pm': ^3.32.0
 
-  '@yiitap/extension-toggle-block@0.21.0':
-    resolution: {integrity: sha512-lZVvCWR7F3ERup+kX/sOMAdaGr2X4mfukLx+Vt91X7Ohppej8sCSvoP0wfBIrrY6/JOMsALRyTacAHYoopyD0g==}
+  '@yiitap/extension-toggle-block@0.22.0':
+    resolution: {integrity: sha512-WSLCIc8I93qG7duU9BX3T+/g5xWCAZ2KAFRczcS2gq5XcCfEpkE8F4F/z7rNkzPPNYhHLlIBFZlEJLOKnCXmOA==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
       '@tiptap/pm': ^3.32.0
 
-  '@yiitap/extension-upload-manager@0.21.0':
-    resolution: {integrity: sha512-fC7HMFEt1mMVM0L1rjnDAIVsM+2KxbcsL0IB7S9FsW5cLs6ft8EjnGZpW21O5EgTJWZYJ3SC0Sa33EhH/C+30w==}
+  '@yiitap/extension-upload-manager@0.22.0':
+    resolution: {integrity: sha512-9ichgwLuFhJt3XQ+nyMdURCBRY4GfPplDMadA20BsEeFxNQukpGBEfOKFCJbEb7ZK6XR7z/AxEigdjifAkll2g==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
 
-  '@yiitap/extension-video@0.21.0':
-    resolution: {integrity: sha512-2RM6vKebAS3FHPSjjqvAgDYnuF7h+fJv1v4Y20OKSJPGP6S5rnUmBiuia3tXAObPz+iGEGtUJrciIMOqkMn2hg==}
+  '@yiitap/extension-video@0.22.0':
+    resolution: {integrity: sha512-sMHHqAdBfm83uogudegLZy83USp3TLXAMR50whwFgob5E/cNOnngl0o3klf1iay822IavpXQSXRpnd2YTtEw8w==}
     peerDependencies:
       '@tiptap/core': ^3.32.0
       '@tiptap/pm': ^3.32.0
 
-  '@yiitap/i18n@0.21.0':
-    resolution: {integrity: sha512-HIdNhMKlF8hu/cud7IBl3sPeT/sR5sZQ4YIaeqZ4rDZE/+ibAv5ycM4y57d4MphqyrR3suiqv1i9XsjVfvK8UQ==}
+  '@yiitap/i18n@0.22.0':
+    resolution: {integrity: sha512-Srd+7Y4fZUcAMzZekP2eVCHqx9cNs8c3za+kndeELueu6bEtveOWu6NktnKS82ZhZFjP40pmJ/5kMjjOhlMQCw==}
 
-  '@yiitap/util-emoji@0.21.0':
-    resolution: {integrity: sha512-aqZDFtk94Kj6YtOGO05xkxte3oBSiwmIkSWFzxL9yYmK9bogga2oburDX4ko+u8mGqN//L85OJUyovmtDosmjw==}
+  '@yiitap/shared@0.22.0':
+    resolution: {integrity: sha512-uNK2R3VuZUOXZy8HbXI26cDqPrz7Cbtmgr32Z0PzooBtz1uOvH7Fjah1TopGvx0ubHebMEUU9azykdgqksLU9A==}
+    peerDependencies:
+      '@tiptap/core': ^3.32.0
+      '@tiptap/pm': ^3.32.0
+      '@yiitap/core': 0.22.0
 
-  '@yiitap/vue-preset@0.21.0':
-    resolution: {integrity: sha512-ZMF0n6sh8FavEDQmz6Q/81CnTDbiWy42TTcxyqPd+IsvoQcFDSH7s/9E2ewoxIDFmhQDJseDV40jXnp4LByPtQ==}
+  '@yiitap/util-emoji@0.22.0':
+    resolution: {integrity: sha512-H8rOxaa42bMhWrpGIaeA6zSgDAmQPL0s58puaVKQ5Bv5coMIFNUNHeyS+V5dxou2E2YlUKtA25WWwMMa5YBuqQ==}
 
-  '@yiitap/vue@0.21.0':
-    resolution: {integrity: sha512-75PYV5efANzLke+DwQLqRYhCyK84vEVPIFMWBIQrh+LspenGFhZFiRy1ovawgFrT+cGXMBytCwk0b2MHr4Pb/Q==}
+  '@yiitap/vue-preset@0.22.0':
+    resolution: {integrity: sha512-pLg4crLqkydyHTSQyhGkby3n6mpkB2Fxq2DV0gwMTr7cbDoGMvXMo4SUQbTUeR4ty4GZOVjoCY2LjHuSR6V9hw==}
+
+  '@yiitap/vue@0.22.0':
+    resolution: {integrity: sha512-wcwoCWms9EpJihE4mJgp3Q/67ooaVvwzEpJ02RuWA9hb0N5P4Sl+aT0Yl+QWxN6WWTrKmMVVQ/zc2CP9mdzX6A==}
     peerDependencies:
       '@mermaid-js/layout-elk': ^0.2.0
       '@tiptap/core': ^3.32.0
@@ -1196,32 +1202,32 @@ packages:
       '@tiptap/starter-kit': ^3.32.0
       '@tiptap/suggestion': ^3.32.0
       '@tiptap/vue-3': ^3.32.0
-      '@types/uuid': ^10.0.0
-      '@yiitap/core': 0.21.0
-      '@yiitap/extension-ai-block': 0.21.0
-      '@yiitap/extension-blockquote': 0.21.0
-      '@yiitap/extension-callout': 0.21.0
-      '@yiitap/extension-char-command': 0.21.0
-      '@yiitap/extension-collapsible-heading': 0.21.0
-      '@yiitap/extension-color-highlighter': 0.21.0
-      '@yiitap/extension-content-guard': 0.21.0
-      '@yiitap/extension-embed': 0.21.0
-      '@yiitap/extension-encrypted': 0.21.0
-      '@yiitap/extension-image': 0.21.0
-      '@yiitap/extension-inline-placeholder': 0.21.0
-      '@yiitap/extension-model-viewer': 0.21.0
-      '@yiitap/extension-multi-column': 0.21.0
-      '@yiitap/extension-placeholder': 0.21.0
-      '@yiitap/extension-selection-decoration': 0.21.0
-      '@yiitap/extension-shortcut': 0.21.0
-      '@yiitap/extension-table': 0.21.0
-      '@yiitap/extension-table-wrapper': 0.21.0
-      '@yiitap/extension-task-item': 0.21.0
-      '@yiitap/extension-toggle-block': 0.21.0
-      '@yiitap/extension-upload-manager': 0.21.0
-      '@yiitap/extension-video': 0.21.0
-      '@yiitap/i18n': 0.21.0
-      '@yiitap/util-emoji': 0.21.0
+      '@yiitap/core': 0.22.0
+      '@yiitap/extension-ai-block': 0.22.0
+      '@yiitap/extension-blockquote': 0.22.0
+      '@yiitap/extension-callout': 0.22.0
+      '@yiitap/extension-char-command': 0.22.0
+      '@yiitap/extension-collapsible-heading': 0.22.0
+      '@yiitap/extension-color-highlighter': 0.22.0
+      '@yiitap/extension-content-guard': 0.22.0
+      '@yiitap/extension-database': 0.22.0
+      '@yiitap/extension-embed': 0.22.0
+      '@yiitap/extension-encrypted': 0.22.0
+      '@yiitap/extension-image': 0.22.0
+      '@yiitap/extension-inline-placeholder': 0.22.0
+      '@yiitap/extension-model-viewer': 0.22.0
+      '@yiitap/extension-multi-column': 0.22.0
+      '@yiitap/extension-placeholder': 0.22.0
+      '@yiitap/extension-selection-decoration': 0.22.0
+      '@yiitap/extension-shortcut': 0.22.0
+      '@yiitap/extension-table': 0.22.0
+      '@yiitap/extension-table-wrapper': 0.22.0
+      '@yiitap/extension-task-item': 0.22.0
+      '@yiitap/extension-toggle-block': 0.22.0
+      '@yiitap/extension-upload-manager': 0.22.0
+      '@yiitap/extension-video': 0.22.0
+      '@yiitap/i18n': 0.22.0
+      '@yiitap/util-emoji': 0.22.0
       katex: ^0.16.25
       lowlight: ^3.3.0
       markdown-it: ^14.1.1
@@ -3205,30 +3211,30 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  '@yiitap/core@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/core@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/extension-ai-block@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(@yiitap/core@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))':
+  '@yiitap/extension-ai-block@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(@yiitap/core@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
-      '@yiitap/core': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/core': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
 
-  '@yiitap/extension-blockquote@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-blockquote@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/extension-blockquote': 3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
     transitivePeerDependencies:
       - '@tiptap/pm'
 
-  '@yiitap/extension-callout@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-callout@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/extension-char-command@0.21.0(@floating-ui/dom@1.7.4)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-char-command@0.22.0(@floating-ui/dom@1.7.4)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
@@ -3236,109 +3242,121 @@ snapshots:
     transitivePeerDependencies:
       - '@floating-ui/dom'
 
-  '@yiitap/extension-collapsible-heading@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-collapsible-heading@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/extension-color-highlighter@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-color-highlighter@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/extension-content-guard@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@yiitap/core@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))':
+  '@yiitap/extension-content-guard@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@yiitap/core@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
-      '@yiitap/core': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/core': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
 
-  '@yiitap/extension-embed@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-database@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))':
+    dependencies:
+      '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
+
+  '@yiitap/extension-embed@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/extension-encrypted@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(@yiitap/core@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))':
+  '@yiitap/extension-encrypted@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(@yiitap/core@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
-      '@yiitap/core': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/core': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
 
-  '@yiitap/extension-image@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-image@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/extension-image': 3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/extension-inline-placeholder@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-inline-placeholder@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/extension-model-viewer@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-model-viewer@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/extension-multi-column@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-multi-column@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/extension-placeholder@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-placeholder@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/extension-selection-decoration@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-selection-decoration@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/extension-shortcut@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/extension-document@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0)))(@tiptap/markdown@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-shortcut@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/extension-document@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0)))(@tiptap/markdown@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/extension-document': 3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))
       '@tiptap/markdown': 3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/extension-table-wrapper@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/extension-table@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-table-wrapper@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/extension-table@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/extension-table': 3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/extension-table@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-table@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/extension-table': 3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/extension-task-item@0.21.0(@tiptap/extension-list@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-task-item@0.22.0(@tiptap/extension-list@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/extension-task-item': 3.33.0(@tiptap/extension-list@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))
       '@tiptap/pm': 3.33.0
     transitivePeerDependencies:
       - '@tiptap/extension-list'
 
-  '@yiitap/extension-toggle-block@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-toggle-block@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/extension-upload-manager@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))':
+  '@yiitap/extension-upload-manager@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
 
-  '@yiitap/extension-video@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
+  '@yiitap/extension-video@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)':
     dependencies:
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/pm': 3.33.0
 
-  '@yiitap/i18n@0.21.0': {}
+  '@yiitap/i18n@0.22.0': {}
 
-  '@yiitap/util-emoji@0.21.0': {}
-
-  '@yiitap/vue-preset@0.21.0(@floating-ui/dom@1.7.4)(@tiptap/extension-code-block@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(highlight.js@11.11.1)(katex@0.16.25)(lowlight@3.3.0)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.42.9)(vue@3.5.13)(y-protocols@1.0.7(yjs@13.6.29))(yjs@13.6.29)':
+  '@yiitap/shared@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(@yiitap/core@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))':
     dependencies:
+      '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
+      '@tiptap/pm': 3.33.0
+      '@yiitap/core': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      uuid: 10.0.0
+
+  '@yiitap/util-emoji@0.22.0': {}
+
+  '@yiitap/vue-preset@0.22.0(@floating-ui/dom@1.7.4)(@tiptap/extension-code-block@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(highlight.js@11.11.1)(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.42.9)(vue@3.5.13)(y-protocols@1.0.7(yjs@13.6.29))(yjs@13.6.29)':
+    dependencies:
+      '@mermaid-js/layout-elk': 0.2.0(mermaid@11.12.0)
       '@tiptap/core': 3.33.0(@tiptap/pm@3.33.0)
       '@tiptap/extension-audio': 3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))
       '@tiptap/extension-bubble-menu': 3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
@@ -3375,45 +3393,50 @@ snapshots:
       '@tiptap/vue-3': 3.33.0(@floating-ui/dom@1.7.4)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(vue@3.5.13)
       '@tiptap/y-tiptap': 3.0.2(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.42.9)(y-protocols@1.0.7(yjs@13.6.29))(yjs@13.6.29)
       '@types/uuid': 10.0.0
-      '@yiitap/core': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-ai-block': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(@yiitap/core@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))
-      '@yiitap/extension-blockquote': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-callout': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-char-command': 0.21.0(@floating-ui/dom@1.7.4)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-collapsible-heading': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-color-highlighter': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-content-guard': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@yiitap/core@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))
-      '@yiitap/extension-embed': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-encrypted': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(@yiitap/core@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))
-      '@yiitap/extension-image': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-inline-placeholder': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-model-viewer': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-multi-column': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-placeholder': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-selection-decoration': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-shortcut': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/extension-document@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0)))(@tiptap/markdown@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-table': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-table-wrapper': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/extension-table@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-task-item': 0.21.0(@tiptap/extension-list@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-toggle-block': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-upload-manager': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))
-      '@yiitap/extension-video': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/i18n': 0.21.0
-      '@yiitap/util-emoji': 0.21.0
+      '@yiitap/core': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-ai-block': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(@yiitap/core@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))
+      '@yiitap/extension-blockquote': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-callout': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-char-command': 0.22.0(@floating-ui/dom@1.7.4)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-collapsible-heading': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-color-highlighter': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-content-guard': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@yiitap/core@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))
+      '@yiitap/extension-database': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))
+      '@yiitap/extension-embed': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-encrypted': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(@yiitap/core@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))
+      '@yiitap/extension-image': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-inline-placeholder': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-model-viewer': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-multi-column': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-placeholder': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-selection-decoration': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-shortcut': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/extension-document@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0)))(@tiptap/markdown@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-table': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-table-wrapper': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/extension-table@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-task-item': 0.22.0(@tiptap/extension-list@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-toggle-block': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-upload-manager': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))
+      '@yiitap/extension-video': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/i18n': 0.22.0
+      '@yiitap/shared': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(@yiitap/core@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))
+      '@yiitap/util-emoji': 0.22.0
+      katex: 0.16.25
+      lowlight: 3.3.0
+      markdown-it: 14.1.1
+      mermaid: 11.12.0
     transitivePeerDependencies:
       - '@floating-ui/dom'
       - '@tiptap/extension-code-block'
       - highlight.js
-      - katex
-      - lowlight
       - prosemirror-model
       - prosemirror-state
       - prosemirror-view
+      - supports-color
       - vue
       - y-protocols
       - yjs
 
-  '@yiitap/vue@0.21.0(4565b22cb0e39c373963a37ab491b818)':
+  '@yiitap/vue@0.22.0(49ab6e9b28c273573e6b4f292063fa7a)':
     dependencies:
       '@floating-ui/dom': 1.7.4
       '@mermaid-js/layout-elk': 0.2.0(mermaid@11.12.0)
@@ -3451,38 +3474,38 @@ snapshots:
       '@tiptap/starter-kit': 3.33.0
       '@tiptap/suggestion': 3.33.0(@floating-ui/dom@1.7.4)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
       '@tiptap/vue-3': 3.33.0(@floating-ui/dom@1.7.4)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(vue@3.5.13)
-      '@types/uuid': 10.0.0
-      '@yiitap/core': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-ai-block': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(@yiitap/core@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))
-      '@yiitap/extension-blockquote': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-callout': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-char-command': 0.21.0(@floating-ui/dom@1.7.4)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-collapsible-heading': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-color-highlighter': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-content-guard': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@yiitap/core@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))
-      '@yiitap/extension-embed': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-encrypted': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(@yiitap/core@0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))
-      '@yiitap/extension-image': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-inline-placeholder': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-model-viewer': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-multi-column': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-placeholder': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-selection-decoration': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-shortcut': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/extension-document@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0)))(@tiptap/markdown@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-table': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-table-wrapper': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/extension-table@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-task-item': 0.21.0(@tiptap/extension-list@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-toggle-block': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/extension-upload-manager': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))
-      '@yiitap/extension-video': 0.21.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
-      '@yiitap/i18n': 0.21.0
-      '@yiitap/util-emoji': 0.21.0
+      '@yiitap/core': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-ai-block': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(@yiitap/core@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))
+      '@yiitap/extension-blockquote': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-callout': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-char-command': 0.22.0(@floating-ui/dom@1.7.4)(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-collapsible-heading': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-color-highlighter': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-content-guard': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@yiitap/core@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))
+      '@yiitap/extension-database': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))
+      '@yiitap/extension-embed': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-encrypted': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(@yiitap/core@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))
+      '@yiitap/extension-image': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-inline-placeholder': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-model-viewer': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-multi-column': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-placeholder': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-selection-decoration': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-shortcut': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/extension-document@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0)))(@tiptap/markdown@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-table': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-table-wrapper': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/extension-table@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-task-item': 0.22.0(@tiptap/extension-list@3.33.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-toggle-block': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/extension-upload-manager': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))
+      '@yiitap/extension-video': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)
+      '@yiitap/i18n': 0.22.0
+      '@yiitap/shared': 0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0)(@yiitap/core@0.22.0(@tiptap/core@3.33.0(@tiptap/pm@3.33.0))(@tiptap/pm@3.33.0))
+      '@yiitap/util-emoji': 0.22.0
       katex: 0.16.25
       lowlight: 3.3.0
       markdown-it: 14.1.1
       mermaid: 11.12.0
       tippy.js: 6.3.7
-      uuid: 10.0.0
       vue: 3.5.13
 
   abort-controller@3.0.0:

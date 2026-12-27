@@ -24,16 +24,16 @@ yarn add @yiitap/vue @yiitap/vue-preset
 pnpm add @yiitap/vue @yiitap/vue-preset
 ```
 == React
-`提示` React版本的Yiitap还在构建中，请保持关注。
+`提示` 从 `v0.22.0` 开始支持React版。
 ```shell
 # npm
-npm -i @yiitap/react
+npm -i @yiitap/react @yiitap/react-preset
 
 # yarn
-yarn add @yiitap/react
+yarn add @yiitap/react @yiitap/react-preset
 
 # pnpm
-pnpm add @yiitap/react
+pnpm add @yiitap/react @yiitap/react-preset
 ```
 :::
 
@@ -83,7 +83,7 @@ console.log('markdown', editor.markdown?.serialize(editor.getJSON()))
 }
 </script>
 ```
-完整的示例请参考: [Demo](https://github.com/pileax-ai/yiitap/blob/main/apps/vue/src/components/Demo.vue)
+完整的示例请参考: [Demo](https://github.com/pileax-ai/yiitap/blob/main/apps/vue/src/pages/Demo.vue)
 == React
 ```jsx typescript
 import { useState } from 'react'
@@ -100,7 +100,7 @@ function App() {
 
 export default App
 ```
-完整的示例请参考: [Demo](https://github.com/pileax-ai/yiitap/blob/main/apps/react/src/App.jsx)
+完整的示例请参考: [Demo](https://github.com/pileax-ai/yiitap/blob/main/apps/react/src/pages/Demo.tsx)
 :::
 
 ## 更多

@@ -1,5 +1,5 @@
 # React 组件
 
-::: warning
-React 实现的组件还在构建中，请保持关注。
+::: info
+从 `v0.22.0` 开始支持React版。
 :::

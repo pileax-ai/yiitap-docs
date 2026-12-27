@@ -23,17 +23,17 @@ yarn add @yiitap/vue @yiitap/vue-preset
 pnpm add @yiitap/vue @yiitap/vue-preset
 ```
 == React
-`Warning` The implementation for React are still under construction. Please stay tuned.
+`Tips` React support since `v0.22.0`.
 
 ```shell
 # npm
-npm -i @yiitap/react
+npm -i @yiitap/react @yiitap/react-preset
 
 # yarn
-yarn add @yiitap/react
+yarn add @yiitap/react @yiitap/react-preset
 
 # pnpm
-pnpm add @yiitap/react
+pnpm add @yiitap/react @yiitap/react-preset
 ```
 :::
 
@@ -83,7 +83,7 @@ function onUpdate({ editor }: { editor: Editor }) {
 }
 </script>
 ```
-For a complete example, please refer to: [Demo](https://github.com/pileax-ai/yiitap/blob/main/apps/vue/src/components/Demo.vue)
+For a complete example, please refer to: [Demo](https://github.com/pileax-ai/yiitap/blob/main/apps/vue/src/pages/Demo.vue)
 == React
 ```jsx typescript
 import { useState } from 'react'
@@ -100,7 +100,7 @@ function App() {
 
 export default App
 ```
-For a complete example, please refer to: [Demo](https://github.com/pileax-ai/yiitap/blob/main/apps/react/src/App.jsx)
+For a complete example, please refer to: [Demo](https://github.com/pileax-ai/yiitap/blob/main/apps/react/src/pages/Demo.tsx)
 :::
 
 ## More
